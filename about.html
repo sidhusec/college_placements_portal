@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background-color: #f4f6f8;
+    }
+
+    .about-section {
+      padding: 60px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+    }
+
+    .about-section h1 {
+      font-size: 40px;
+      margin: 0;
+    }
+
+    h2 {
+      text-align: center;
+      margin-top: 40px;
+      color: #333;
+      font-size: 32px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      flex-wrap: wrap;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+      gap: 20px;
+    }
+
+    .column {
+      flex: 1 1 250px;
+      max-width: 300px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 15px;
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.2);
+    }
+
+    .container h2 {
+      color: #222;
+      margin-bottom: 10px;
+    }
+
+    .title {
+      color: #777;
+      font-size: 16px;
+      margin-bottom: 10px;
+    }
+
+    .container p {
+      margin: 6px 0;
+      color: #555;
+      font-size: 15px;
+      word-break: break-word;
+    }
+
+    @media screen and (max-width: 900px) {
+      .row {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="about-section">
+    <h1>PLACEMENT PORTAL MANAGEMENT TEAM</h1>
+  </div>
+
+  <h2>Our Team</h2>
+  <div class="row">
+    <div class="column">
+      <div class="card">
+        <div class="container">
+          <h2>K. ADHITHYA</h2>
+          <p class="title">Team Member</p>
+          <p>23B81A7204</p>
+          <p>adhithyakodithala02@gmail.com</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="column">
+      <div class="card">
+        <div class="container">
+          <h2>B. SWAMY</h2>
+          <p class="title">Team Member</p>
+          <p>23B81A7252</p>
+          <p>swamybhumula123@gmail.com</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="column">
+      <div class="card">
+        <div class="container">
+          <h2>T. THANMAI</h2>
+          <p class="title">Team Member</p>
+          <p>23B81A7253</p>
+          <p>thanmaithatipalli@gmail.com</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

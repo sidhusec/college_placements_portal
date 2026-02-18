@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="POST" action="filter_students.php" style="text-align:center;">
+        <label>Company Name:</label>
+        <input type="text" name="company" required><br><br>
+        <label>Minimum CGPA:</label>
+        <input type="number" name="min_cgpa" step="0.01" required><br><br>
+        <label>Maximum Backlogs:</label>
+        <input type="number" name="max_backlogs" required><br><br>
+        <input type="submit" value="Filter Students">
+    </form>
+    
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: linear-gradient(-45deg, #eee1cf, #e4ebd3,#f9f9f9,#ebc2f1);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;  
+      min-height: 100vh;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 50px auto;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+      padding: 30px;
+      animation: fadeIn 1.5s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .container h2 {
+      text-align: center;
+      color: #333;
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .container p {
+      text-align: center;
+      color: #666;
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .column {
+      flex: 1 1 45%;
+      padding: 20px;
+    }
+
+    .column img {
+      width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    form {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    form h1, form h3 {
+      text-align: center;
+      color: #222;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .row {
+        flex-direction: column;
+      }
+
+      .column {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Contact Us</h2>
+    <p>Meet us in CVR college or leave us a message:</p>
+
+    <div class="row">
+      <div class="column">
+        <img src="image.jpg" alt="CVR College Image">
+      </div>
+
+      <div class="column">
+        <form>
+          <h1>DEPARTMENT OF ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</h1>
+          <h3>CVR COLLEGE OF ENGINEERING</h3>
+          <h3>Vasthunagar - IBRAHIMPATNAM</h3>
+          <h3>Contact No: 8341143782</h3>
+          <h3>Email: hod.aid@cvr.ac.in</h3>
+        </form>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

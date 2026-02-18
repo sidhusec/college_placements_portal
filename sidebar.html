@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Options</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+    }
+
+    .login-container {
+  display: flex;
+  justify-content: flex-start;     /* Aligns items to the left */
+  gap: 60px;                       /* Equal space between images */
+  padding: 60px 20px;
+  margin-left: 50px;              /* Push the whole block to the left */
+}
+
+    .login-container a img {
+      width: 200px;
+      height: 200px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .login-container a img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="login-container">
+    <div class="login-box">
+      <a href="hod_login.php">
+        <img src="hod.jpg" alt="HOD">
+      </a>
+      <p>HOD</p>
+    </div>
+    <div class="login-box">
+      <a href="student_login.php">
+        <img src="student.jpg" alt="Student">
+      </a>
+      <p>Student</p>
+    </div>
+    <div class="login-box">
+      <a href="staff_login.php">
+        <img src="admin1.jpg" alt="Admin">
+      </a>
+      <p>Admin</p>
+    </div>
+  </div>
+
+  <div id="data"></div>
+
+</body>
+</html>
